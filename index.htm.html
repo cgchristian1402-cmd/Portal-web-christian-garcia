@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Christian García Díaz | Blog Personal</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f4f7fb;
+    color: #333;
+}
+
+header {
+    background: linear-gradient(135deg, #4facfe, #00f2fe);
+    color: white;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 2.5rem;
+}
+
+header p {
+    margin-top: 10px;
+    font-weight: 300;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    background: white;
+    padding: 15px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #4facfe;
+}
+
+section {
+    padding: 60px 10%;
+}
+
+h2 {
+    margin-bottom: 30px;
+    color: #4facfe;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+    margin-bottom: 25px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.skills span {
+    display: inline-block;
+    background: #e3f2fd;
+    color: #0077ff;
+    padding: 8px 15px;
+    border-radius: 20px;
+    margin: 5px;
+    font-size: 0.9rem;
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    border-radius: 25px;
+    background: #4facfe;
+    color: white;
+    text-decoration: none;
+    margin-top: 15px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #00c6ff;
+}
+
+.carousel {
+    position: relative;
+    max-width: 700px;
+    margin: auto;
+    overflow: hidden;
+    border-radius: 15px;
+}
+
+.slides {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+}
+
+.slides img {
+    width: 100%;
+    border-radius: 15px;
+}
+
+.controls {
+    position: absolute;
+    top: 50%;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    transform: translateY(-50%);
+}
+
+.controls button {
+    background: rgba(255, 255, 255, 0.7);
+    border: none;
+    padding: 10px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    background: white;
+    margin-top: 40px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+</style>
+</head>
+<body>
+<header>
+<img src="chris.jpg" alt="Foto de Christian" 
+style="width:200px; height:200px; border-radius:50%; object-fit:cover;">
+    
+<h1>Christian García Díaz</h1>
+<p>Estudiante de Ingeniería en Sistemas Computacionales</p>
+<a href="#contacto" class="btn">Contáctame</a>
+</header>
+<nav>
+<a href="#sobre">Sobre mí</a>
+<a href="#formacion">Formación</a>
+<a href="#skills">Habilidades</a>
+<a href="#proyectos">Proyectos</a>
+<a href="#ubicacion">Ubicación</a>
+<a href="#contacto">Contacto</a>
+</nav>
+<section id="sobre">
+<h2>🎯 Objetivo Profesional</h2>
+<div class="card">
+<p>Estudiante de Ingeniería en Sistemas Computacionales con conocimientos en desarrollo web, programación y administración de bases de datos. Busco una oportunidad donde pueda aplicar mis habilidades, aportar soluciones eficientes y continuar desarrollándome profesionalmente en el sector tecnológico.</p>
+</div>
+</section>
+<section id="ubicacion">
+<h2>📍 Ubicación</h2>
+<div class="card">
+<p>Ecatepec, Estado de México</p>
+<p>Disponibilidad presencial o remota.</p>
+</div>
+</section>
+<section id="formacion">
+<h2>🎓 Formación Académica</h2>
+<div class="card">
+<p><strong>Técnico en Computación</strong><br>Universidad de Ecatepec Bachillerato Tecnológico</p>
+</div>
+<div class="card">
+<p><strong>Ingeniería en Sistemas Computacionales</strong> (8° Cuatrimestre de 9)<br>Universidad de Ecatepec</p>
+</div>
+</section>
+<section id="skills">
+<h2>💻 Conocimientos Técnicos</h2>
+<div class="card skills">
+<span>Java</span>
+<span>HTML5</span>
+<span>CSS3</span>
+<span>JavaScript (Fundamentos)</span>
+<span>MySQL</span>
+<span>VS Code</span>
+<span>NetBeans</span>
+<span>Figma</span>
+<span>Redes LAN</span>
+<span>Wireshark</span>
+<span>Fundamentos de Ciberseguridad</span>
+<span>Mongo DB</span>
+<span>Visual Basic 6.0</span>
+<span>Acces</span>
+<span>Excel</span>
+<span>PowerPoint</span>
+<span>Word</span>
+</div>
+</section>
+<section id="proyectos">
+<h2>🛠 Proyectos Destacados</h2>
+<div class="grid">
+<div class="card"><h3>Desarrollo Web Responsivo</h3><p>Creación de páginas web con HTML y CSS incluyendo cards, modales y barras de progreso.</p></div>
+<div class="card"><h3>Gestión de Bases de Datos</h3><p>Diseño y administración de bases de datos en MySQL con relaciones y consultas.</p></div>
+<div class="card"><h3>Aplicaciones en Java</h3><p>Desarrollo de aplicaciones básicas aplicando lógica de programación en NetBeans.</p></div>
+<div class="card"><h3>Análisis de Red</h3><p>Monitoreo de tráfico y aplicación de reglas básicas de seguridad.</p></div>
+</div>
+<div class="carousel" style="margin-top:40px;">
+<div class="slides" id="slide">
+<img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085" alt="Código">
+<img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c" alt="Programación">
+<img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c" alt="Trabajo en equipo">
+</div>
+<div class="controls">
+<button onclick="prev()">❮</button>
+<button onclick="next()">❯</button>
+</div>
+</div>
+</section>
+<section id="contacto">
+<h2>📞 Contacto</h2>
+<div class="card">
+<p><strong>Teléfono:</strong> 56-57-83-61-17</p>
+<p><strong>Email:</strong> cgchristian1402@gmail.com</p>
+<a href="#" class="btn">LinkedIn</a>
+<a href="#" class="btn">GitHub</a>
+<a href="#" class="btn">Indeed</a>
+<a href="#" class="btn">OCC Mundial</a>
+</div>
+</section>
+<footer>
+<p>© 2026 Christian García Díaz | Ingeniería en Sistemas Computacionales</p>
+</footer>
+<script>
+let index=0;
+function showSlide(){const slides=document.getElementById('slide');slides.style.transform=`translateX(${-index*100}%)`}
+function next(){const total=document.querySelectorAll('#slide img').length;index=(index+1)%total;showSlide()}
+function prev(){const total=document.querySelectorAll('#slide img').length;index=(index-1+total)%total;showSlide()}
+setInterval(next,4000);
+</script>
+</body>
+</html>
